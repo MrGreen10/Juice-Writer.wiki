@@ -1,0 +1,1 @@
+Templates. Templates save you time. There are currently 3 templates available in version 1.14. You can choose and use the one you like. To do this, go to the "Templates" section and choose the template that suits you.
