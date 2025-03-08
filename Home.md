@@ -1,1 +1,1 @@
-Welcome to the Juice-Writer wiki!
+Juice Writer Tutorials.
