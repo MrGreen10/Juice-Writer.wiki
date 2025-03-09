@@ -8,5 +8,5 @@ WASD: Character controls
 Creator: MrGreen10
 Step 4 Decoration
 Now let's make it a little more beautiful! "Edit" "Text Color" then choose the color you want for your line. If you want to show that you own the Copyright of your game, you can choose the © sign by saying "Other Characters".
-**This tutorial uses some features from version 1.17.**
+**This tutorial uses some features from version 1.17**
 [Download Version 1.18 for More Features!](https://github.com/MrGreen10/Juice-Writer/releases/tag/1.18)
