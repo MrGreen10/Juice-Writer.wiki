@@ -1,3 +1,3 @@
 Desteklenen Juice Writer Sürümleri:
-1.35,
-1.35 Legacy
+1.36,
+1.36 Legacy
