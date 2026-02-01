@@ -1,10 +1,16 @@
 **[TR]**
 Juice Writer artık çok gelişti ve daha önce paylaştığım öğreticilerde halen yeni özelliklerin nasıl kullanılacağı yok bu yüzden işte yeni öğretici.
+
 **Vurgulama**
+
 Diyelim ki belgenizde önemli bir yeri işaretlemek istiyorsunuz bunu yapmak için önce yazınızı seçin sağ üstteki "Vurgula" tuşunun üstüne fare imlecinizi getirin sonra vurgulamak istediğiniz rengi seçin işlem bu kadar!
+
 **Biçimi temizlemek**
+
 Eğer belgenizde yanlış bir renk/yazı tipi seçtiyseniz ve kaldıramadıysanız biçimi temizlemeyi kullanın önce yazınızı seçin üstteki tuşlardan "Düzen" kısmına fare imlecinizi getirin daha sonra "Biçimi temizle" basın işlem bu kadar!
+
 **Otomatik Kaydetme**
+
 Eğer belgelerinizi kaydetmeyi unutuyorsanız bu tam size göre üstteki menüden Oto Kaydet tikini işaretleyin böylece her 10 saniyede bir kayıt alınacak(Bu işlemi optimize ettim bilgisayarı fazla yormuyor.) kayıtlara C:\JuiceWriter yolundan ulaşabilirsiniz.
 NOT:Bu öğreticide her şeye değinmedim
 
