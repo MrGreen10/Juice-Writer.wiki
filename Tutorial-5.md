@@ -1,3 +1,4 @@
+**[TR]**
 Juice Writer artık çok gelişti ve daha önce paylaştığım öğreticilerde halen yeni özelliklerin nasıl kullanılacağı yok bu yüzden işte yeni öğretici.
 **Vurgulama**
 Diyelim ki belgenizde önemli bir yeri işaretlemek istiyorsunuz bunu yapmak için önce yazınızı seçin sağ üstteki "Vurgula" tuşunun üstüne fare imlecinizi getirin sonra vurgulamak istediğiniz rengi seçin işlem bu kadar!
