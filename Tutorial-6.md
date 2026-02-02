@@ -1,0 +1,2 @@
+Juice Writer 1.39 sürümü ile gelen yeni küçük büyük harf çevirme özelliği nasıl kullanılır?
+Öncelikle yazımızı seçiyoruz daha sonra "Yazı" bölümünden çevirmek istediğimize seçiyoruz(Küçük harf/Büyük harf)
