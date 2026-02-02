@@ -1,1 +1,1 @@
-_**Juice Writer 1.38**_
+_**Juice Writer 1.39**_
