@@ -13,6 +13,7 @@ Eğer belgenizde yanlış bir renk/yazı tipi seçtiyseniz ve kaldıramadıysan�
 
 Eğer belgelerinizi kaydetmeyi unutuyorsanız bu tam size göre üstteki menüden Oto Kaydet tikini işaretleyin böylece her 10 saniyede bir kayıt alınacak(Bu işlemi optimize ettim bilgisayarı fazla yormuyor.) kayıtlara C:\JuiceWriter yolundan ulaşabilirsiniz.
 NOT:Bu öğreticide her şeye değinmedim
+NOT:Oto kaydet özelliği C:\JuiceWriter yolundaki dosyanın üzerine yazarak çalışır başka bir belge yazarken yedeklediğinizden emin olun!!!
 
 **[EN]**
 Juice Writer has evolved a lot, and the tutorials I shared before do not include how to use the newer features.
@@ -35,6 +36,7 @@ That’s it!
 If you often forget to save your documents, this feature is perfect for you.
 From the top menu, enable the Auto Save option. This will automatically save your document every 10 seconds.
 (I optimized this feature so it does not heavily impact system performance.)
+NOTE:The AutoSave feature overwrites the file, so always back up your data before writing a new document!
 
 You can find the saved files at:
 C:\JuiceWriter
