@@ -1,6 +1,6 @@
 # Detaylı Öğretici 2026
 Son öğreticiden bu yana bir sürü yeni özellik eklendi ve bazı öğreticiler artık eski kaldırılmış yöntemler kullandığı için artık yeni bir öğretici yazmanın vakti gelmişti.
-# Özellikler
+# Hangi bölümdeki hangi özellik nasıl kullanılır?
 İlk olarak program özellikleriyle başlayalım.
 Üstte gördüğünüz **Dosya** kısmı belgenizi kaydetmek,yazdırmak için kullanılır kaydetmek için Kaydet'e basıp kaydetmek istediğiniz yeri seçip kaydet tuşuna basın. Yazdırmak için Yazdır tuşuna basıp yazıcınızı seçtikten sonra Tamam'a basın.
 
